@@ -1,0 +1,5 @@
+This is a tiny sample corpus for the minimal GPT implementation.
+You can replace this file with any text you like.
+Overfitting a small file like this is a good sanity check that
+the model and training loop are wired up correctly.
+
